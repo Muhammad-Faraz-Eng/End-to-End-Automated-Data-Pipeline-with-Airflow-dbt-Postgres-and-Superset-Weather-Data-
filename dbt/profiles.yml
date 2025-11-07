@@ -1,0 +1,12 @@
+my_project:
+  outputs:
+    dev:
+      dbname: <placeholder>
+      host: <placeholder>
+      pass: <placeholder>
+      port: 5432
+      schema: dev
+      threads: 4
+      type: postgres
+      user: <placeholder>
+  target: dev
